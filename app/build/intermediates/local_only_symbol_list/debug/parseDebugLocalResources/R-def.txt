@@ -1,0 +1,32 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color purple_200
+color purple_500
+color purple_700
+color teal_200
+color teal_700
+color white
+drawable avatar1
+drawable bg_circle
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id btnAdd
+id btnSave
+id edtEmail
+id edtName
+id edtPhone
+id edtSearch
+id imgAvatar
+id recyclerViewContacts
+id txtJob
+id txtName
+layout activity_add_contact
+layout activity_main
+layout item_contact
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Theme.ContactManager
+xml backup_rules
+xml data_extraction_rules
